@@ -24,6 +24,7 @@ body:
         - A pond, river or shoreline
         - A road, sidewalk or junction
         - A lot line or lot use
+        - A property value or zoning district
         - A tax rate or cost
         - Something else
     validations:

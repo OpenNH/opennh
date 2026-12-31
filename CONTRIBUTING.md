@@ -37,7 +37,7 @@ Your additions do not show up here right away. They appear the next time we down
 ## House rules
 
 - **Every number needs a public source**, named beside it in the code. No made-up figures. If a figure is weak, say so on the page.
-- **A missing town figure stops the build.** Never fill it in from another town.
+- **A missing town figure stops the page.** An estimate that leans on other towns is fine only if the page says so beside the number. Never fill a gap quietly.
 - **No owner names or sale prices** on the map, and nothing that singles out one private home.
 - **What visitors type stays on their screen.** No tracking, and nothing saved or sent.
 - **Plain words.** Write for a neighbor, not a planner.
