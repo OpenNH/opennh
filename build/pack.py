@@ -17,7 +17,7 @@ for s in sorted((p.parent.name for p in T.glob('*/built.json') if p.parent.name!
     n=KEEP.get(s) or next(k for k in range(1,99) if load.get(k,0)+z<=CAP or not load.get(k))
     load[n]=load.get(n,0)+z;at[s]=f'/nh-{n}/'
     for f in F: link(f,O/f'nh-{n}'/f.relative_to(T))
-link(ROOT/'docs/public/README.md',M/'README.md');dump(M/'towns/index.json',at)
+link(ROOT/'docs/live-site-readme.md',M/'README.md');dump(M/'towns/index.json',at)
 if '--save' in sys.argv: dump(WF,{s:int(v[4:-1]) for s,v in at.items()})
 assert max(load.values())<9e8,load
 OR=json.loads((S/'origins.json').read_text());miss=[s for s in at if s not in OR];assert not miss,('run build/origins.py',miss)
