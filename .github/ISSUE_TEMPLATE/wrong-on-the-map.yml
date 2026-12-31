@@ -1,0 +1,47 @@
+name: Something wrong on the map
+description: A missing building, a pond that is not there, a wrong road, or a tax figure that looks off.
+title: "Town: "
+labels: [map]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This report is public. Please leave out names, phone numbers and anything private about a person or a home.
+  - type: input
+    id: town
+    attributes:
+      label: Town
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is wrong?
+      options:
+        - A building is missing
+        - A building is shown that is not there
+        - A building looks wrong
+        - A pond, river or shoreline
+        - A road, sidewalk or junction
+        - A lot line or lot use
+        - A tax rate or cost
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Tell us what it should be
+      description: One or two sentences is plenty.
+    validations:
+      required: true
+  - type: input
+    id: spot
+    attributes:
+      label: Spot on the map
+      description: Latitude and longitude. The button on the site fills this in.
+  - type: input
+    id: map
+    attributes:
+      label: Link to the spot
+      description: The button on the site fills this in.

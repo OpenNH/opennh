@@ -1,0 +1,187 @@
+{
+"source": "US Census Bureau school district outlines (TIGERweb) laid over the state's town lines, 2026-12-30, matched against https://en.wikipedia.org/wiki/List_of_school_districts_in_New_Hampshire. A town in either list is treated as sharing. From the second list or general knowledge only: Hanover and Orford (districts shared with Vermont towns), Alton and Barnstead (shared high school).",
+"shared": {
+"Souhegan": [
+"Amherst",
+"Mont Vernon"
+],
+"Profile and Lafayette": [
+"Bethlehem",
+"Easton",
+"Franconia",
+"Sugar Hill"
+],
+"ConVal": [
+"Antrim",
+"Bennington",
+"Dublin",
+"Francestown",
+"Greenfield",
+"Hancock",
+"Peterborough",
+"Sharon",
+"Temple"
+],
+"Hillsboro-Deering": [
+"Deering",
+"Hillsborough"
+],
+"Exeter Region": [
+"Brentwood",
+"East Kingston",
+"Exeter",
+"Kensington",
+"Newfields",
+"Stratham"
+],
+"Fall Mountain": [
+"Acworth",
+"Alstead",
+"Charlestown",
+"Langdon",
+"Walpole"
+],
+"Governor Wentworth": [
+"Brookfield",
+"Effingham",
+"New Durham",
+"Ossipee",
+"Tuftonboro",
+"Wolfeboro"
+],
+"Gorham Randolph Shelburne": [
+"Gorham",
+"Randolph",
+"Shelburne"
+],
+"Hollis-Brookline": [
+"Brookline",
+"Hollis"
+],
+"Inter-Lakes": [
+"Center Harbor",
+"Meredith",
+"Sandwich"
+],
+"Jaffrey-Rindge": [
+"Jaffrey",
+"Rindge"
+],
+"Kearsarge": [
+"Bradford",
+"New London",
+"Newbury",
+"Springfield",
+"Sutton",
+"Warner",
+"Wilmot"
+],
+"Lincoln-Woodstock": [
+"Lincoln",
+"Woodstock"
+],
+"Mascenic": [
+"Greenville",
+"New Ipswich"
+],
+"Mascoma Valley": [
+"Canaan",
+"Dorchester",
+"Enfield",
+"Grafton",
+"Orange"
+],
+"Monadnock": [
+"Fitzwilliam",
+"Gilsum",
+"Richmond",
+"Roxbury",
+"Swanzey",
+"Troy"
+],
+"Merrimack Valley": [
+"Boscawen",
+"Loudon",
+"Salisbury",
+"Webster",
+"Concord"
+],
+"Newfound Area": [
+"Alexandria",
+"Bristol",
+"Danbury",
+"New Hampton",
+"Bridgewater",
+"Groton",
+"Hebron"
+],
+"Oyster River": [
+"Durham",
+"Lee",
+"Madbury"
+],
+"Pemi-Baker": [
+"Ashland",
+"Campton",
+"Holderness",
+"Plymouth",
+"Rumney",
+"Thornton",
+"Wentworth"
+],
+"Shaker": [
+"Belmont",
+"Canterbury"
+],
+"Timberlane": [
+"Atkinson",
+"Danville",
+"Plaistow",
+"Sandown"
+],
+"Wilton-Lyndeborough": [
+"Lyndeborough",
+"Wilton"
+],
+"Winnacunnet": [
+"Hampton",
+"Hampton Falls",
+"North Hampton",
+"Seabrook"
+],
+"Winnisquam": [
+"Northfield",
+"Sanbornton",
+"Tilton"
+],
+"John Stark": [
+"Henniker",
+"Weare"
+],
+"White Mountains": [
+"Carroll",
+"Dalton",
+"Jefferson",
+"Lancaster",
+"Whitefield"
+],
+"Dresden": [
+"Hanover"
+],
+"Rivendell": [
+"Orford"
+],
+"Prospect Mountain": [
+"Alton",
+"Barnstead"
+],
+"Sanborn Regional": [
+"Kingston",
+"Newton"
+],
+"Lisbon Regional": [
+"Lisbon",
+"Lyman"
+]
+}
+}
