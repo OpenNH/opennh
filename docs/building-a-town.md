@@ -30,3 +30,11 @@ Files land in `site/towns/<town>/`. Check them with `python3 test/towns.py`, the
 `python3 build/setup.py --fresh` hands every town the newest OpenStreetMap data after you delete `raw/osm_nh/nh.osm.pbf`.
 
 Only maintainers publish. `build/where.json` says which repository holds each town, and a town never moves.
+
+## Values, zoning and budget
+
+1. `python3 build/values_get.py values` and `python3 build/values_get.py zoning` download the two statewide files into `raw/`. Owner names and mailing addresses are never requested.
+2. `python3 build/values.py [town]` ties values and zoning to the lots. `python3 build/local.py [town]` works out the town's starting numbers. Run `values.py` for every town first, because small towns borrow from their neighbors.
+3. `node test/values.mjs` adds up what the page would show and compares it with the state's certified total.
+
+Set `NH_VALUES` to a folder to write and test there instead of in `site/towns`.

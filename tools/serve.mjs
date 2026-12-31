@@ -14,7 +14,7 @@ export function serve(port = 8800) {
     let p = decodeURIComponent(q.url.split('?')[0]); if (p.endsWith('/')) p += 'index.html'; const type = MIME[p.split('.').pop()] || 'application/octet-stream';
     if (p === '/towns/index.json') { const mine = new Set(built()), at = {}; for (const s in where) at[s] = `/live/nh-${where[s]}/`; for (const s of mine) at[s] = 'towns/'; return send(o, 200, type, JSON.stringify(at)); }
     if (/^\/live\/nh-\d+\//.test(p)) return send(o, 200, type, await live(p.slice(5)));
-    const f = inside(SITE, p); if (!f || !fs.existsSync(f)) return send(o, 404, 'text/plain', ''); send(o, 200, type, fs.readFileSync(f));
+    let f = inside(SITE, p); if (process.env.NH_VALUES && f && !fs.existsSync(f) && p.startsWith('/towns/')) f = inside(process.env.NH_VALUES, p.slice(6)); if (!f || !fs.existsSync(f)) return send(o, 404, 'text/plain', ''); send(o, 200, type, fs.readFileSync(f));
   } catch (e) { send(o, e.status || 500, 'text/plain', ''); } }).listen(port, '127.0.0.1');
 }
 if (import.meta.url === pathToFileURL(process.argv[1]).href) { const port = +process.env.PORT || 8800; serve(port); console.log(`OpenNH is at http://localhost:${port}  (Ctrl+C stops it)`); }

@@ -10,7 +10,7 @@ Good first jobs, smallest first. Open an issue to say you are taking one.
 
 **Medium**
 
-- Find better starting costs for your part of the state. Many figures in `site/js/bill.js` come from Salem and are marked `salem: 1`. Each new one needs a public source.
+- Find better starting costs for your part of the state. Road and sidewalk costs in `site/js/bill.js` are planning figures, not town figures. Each new one needs a public source.
 - Show on the lot panel where each building outline came from: FEMA, OpenStreetMap or Microsoft.
 - Test on older phones and find what makes it slow.
 
