@@ -53,7 +53,7 @@ The data keeps its own terms:
 - **Building outlines:** FEMA USA Structures, © OpenStreetMap contributors, and Microsoft US Building Footprints. The combined building files (`buildings.json`) are offered under the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
 - **Water, parks, paths, driveways, bridges and sidewalks:** © OpenStreetMap contributors, Open Database License. More ponds: U.S. Geological Survey, and U.S. Fish and Wildlife Service through NH GRANIT.
 - **Town lines, lots and road lines:** NH GRANIT and the NH Department of Transportation. Lot data: NH Department of Revenue Administration and Axiomatic, Inc.
-- **Assessed values:** NH GRANIT and NH Department of Revenue Administration, statewide parcel file. For planning only, not for legal use. Where a town's values are older than its 2025 total, the page raises them all by the same share and calls them estimates.
+- **Assessed values:** NH GRANIT and NH Department of Revenue Administration, statewide parcel file. For planning only, not for legal use. In 41 towns the values are clearly old, so the page raises them all by the same share and calls them estimates. In 42 more it cannot tell, so it shows them untouched with a caution.
 - **Zoning:** New Hampshire Zoning Atlas, Center for Ethics in Society at Saint Anselm College, as of June 1, 2023. For information only. The town's own ordinance decides.
 - **Town spending:** U.S. Census Bureau, Census of Governments and Annual Survey, 2022 to 2024, only where the town reported it. **Home counts:** 2020 Census. **Cost per student:** NH Department of Education, 2023-24.
 - **Tax rates and values:** NH Department of Revenue Administration, 2025 Municipal Tax Rates (`build/tax_2025.txt`).

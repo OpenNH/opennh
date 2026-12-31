@@ -16,7 +16,7 @@ def homeval(s):
 r3=lambda v:round(v,-3)
 FILE='assessed values in the state parcel file'
 def values(s):
-    q=S[s];nm=q['name'];o={};h,frm=homeval(s);old=' brought up to the 2025 total' if q['k']=='old' else '';base=f'{nm} has too few to go by' if q['k']!='none' else f'The state file has no usable values for {nm}'
+    q=S[s];nm=q['name'];o={};h,frm=homeval(s);old=' brought up to the 2025 total' if q['k']=='old' else ', which may be behind the tax bills' if q['k']=='low' else '';base=f'{nm} has too few to go by' if q['k']!='none' else f'The state file has no usable values for {nm}'
     def put(k,m,what,unit,scale=1,extra=''):
         v=med(s,m)
         if v and not frm: o[k]={'v':int((r3 if unit else round)(v*scale)),'src':f'{nm}: middle of {n_(s,m):,} {what}, {FILE}{old}.{extra}','own':1}
@@ -24,15 +24,19 @@ def values(s):
             # never outside what has been measured in a New Hampshire town with enough of them
             r,g=borrowed(s,m);seen=[med(t,m) for t in S if med(t,m)];x=min(max(h*r,min(seen)),max(seen));held='' if x==h*r else ' Held to the range seen in New Hampshire towns.'
             o[k]={'v':int((r3 if unit else round)(x*scale)),'src':f'{base}. Estimated from {frm or nm} home values and {what} in {g}.{held}{extra}','own':0}
-    put('house','home2010','houses built since 2010',1);put('duplex','condo2000','condo homes built since 2000',1,1,' Condos stand in for townhouses.')
+    put('house','home2010','houses built since 2010',1);put('duplex','condo2000','condo homes built since 2000',1,1,' Condos stand in for townhouses.'+(' Raised condo values are rough: in Peterborough they ran high.' if q['k']=='old' else ''))
     put('apt','apt','apartment buildings of five homes or more',1,1000,' Our estimate, at 1,000 sq ft per apartment. A new building is often worth more.');o['apt']['ours']=1
     put('shop','shop','stores, per square foot',0);put('office','office','offices, per square foot',0);put('ind','ind','industrial buildings, per square foot',0)
     # what the town raises by property tax, spread over what is taxed. An average, not the cost of one more home
-    t=T[s];homes=H[key(nm)][0];rate=t['town'];m=q['sum'];com=med(s,'com') or h*borrowed(s,'com')[0];biz=min(.6,m['bizv']/m['allv']) if q['k']!='none' and m['allv'] else None
-    if biz is None: b=[S[x]['sum'] for x in S if CO[x]==CO[s] and S[x]['k']!='none'];biz=st.median(x['bizv']/x['allv'] for x in b)
-    unit=max(0,t['v']*rate/1000*(1-biz)/homes)
+    t=T[s];homes=H[key(nm)][0];rate=t['town'];com=med(s,'com') or h*borrowed(s,'com')[0]
+    def res(x): m=S[x]['sum'];return m['resv']/m['allv'] if m['allv'] else None
+    def per(x): f=res(x);return T[x]['v']*T[x]['town']/1000*(f if f is not None else st.median(res(y) for y in S if CO[y]==CO[x] and res(y) is not None))/H[key(S[x]['name'])][0]
+    unit=per(s)
     o['svcUnit']={'v':int(round(unit,-1)),'src':f'{nm}: 2025 town property tax on homes, divided by {homes:,} homes (2020 census). This is the average. One more home may cost the town less.','own':1}
     o['svcSf']={'v':round(max(0,rate*com/1000),2),'src':f'{nm}: 2025 town property tax per square foot of business space, on average. New space may cost the town less.','own':1 if med(s,'com') else 0}
+    if rate<=0:   # the town still spends money on homes; it just does not raise it by property tax
+        near=[x for x in S if CO[x]==CO[s] and T[x]['town']>0];why=f'{nm} raises nothing for the town by property tax, because other income covers it. This is the middle of {len(near)} {CN[CO[s]]} County towns, so the real effect on {nm} taxpayers may be smaller.'
+        o['svcUnit']={'v':int(round(st.median(per(x) for x in near),-1)),'src':why,'own':0};o['svcSf']={'v':round(st.median(T[x]['town'] for x in near)*com/1000,2),'src':why,'own':0}
     return o
 # ---- cost per student, by the district the state lists
 PU={}

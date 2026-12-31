@@ -1,7 +1,10 @@
 """python3 build/values.py [slug ...]   Assessed value and zoning for every lot -> <out>/<slug>/{values,zoning}.json, and the facts behind each town's starting numbers -> raw/stats/<slug>.json.
 Records are tied to lots by position and checked by street address. Nothing is filled in by guess: a lot with no record says so.
 values.json  lots: one row per lot in net.json, [value, year built, inside sq ft, kind] or 0. kind 1 = tax exempt, 2 = this lot is a smaller piece of a property whose value sits on another lot. adr: values for addresses that have no lot.
-             k: add up the taxable lots, divide by the state's 2025 taxable total. 'ok' when it is .88 to 1.12. 'old' when nearly every lot has a value but they add up to less: the page scales them and says it is an estimate. 'over' when they add up to more (exempt property not marked in the file). 'none' when most lots have no value."""
+             k: add up the taxable lots, divide by the state's 2025 taxable total. Power lines, plants and pipes are left out of that sum, as the state leaves them out.
+             'ok' when it is .88 to 1.12. 'over' when it is more. 'none' when most lots have no value. When it is less, the file may be old or property may be missing, and only the first may be scaled up:
+             'old' needs a total under .7 even counting exempt property, a value on 93% of lots, and few values changed at the last update. Everything else is 'low' and is shown untouched. (Exeter is short on paper, yet 3,524 of 3,541 lots match the town's own list.)"""
+CHECKED={'peterborough':'old','exeter':'ok'}   # compared lot by lot with the town's own public list, December 2026
 import collections,glob,gzip,json,os,pathlib,pickle,re,statistics as st,sys
 from concurrent.futures import ProcessPoolExecutor
 from shapely.geometry import Polygon,Point
@@ -27,7 +30,8 @@ def split():
         for f in json.loads(gzip.decompress(open(p,'rb').read())): Z.append((f['attributes'],rings(f['geometry'])))
     safe(ROOT/'raw/bytown/zoning.pkl').write_bytes(pickle.dumps(Z));safe(ROOT/'raw/bytown/done').write_text('1')
 def exempt(a):
-    c=str(a['LandUseCode'] or '').strip().upper();return bool(re.search('EXEMPT|EXM|MUNIC|CHURCH|TAX EX',c) or re.fullmatch(r'9\d\d[A-Z0-9]?',c) or a['SLUC'] in('21','25','28','29','30','31','32','36') or str(a.get('IsStateOwned')).lower() in('1','yes','y','true'))
+    c=str(a['LandUseCode'] or '').strip().upper();return bool(re.search('EXEMPT|EXM|MUNIC|CHURCH|TAX EX',c) or re.match(r'9\d\d([A-Z0-9]?$|-)',c) or a['SLUC'] in('21','25','28','29','30','31','32','36') or str(a.get('IsStateOwned')).lower() in('1','yes','y','true'))
+def utility(a): return a['SLUC']=='60' or a['SLUC']=='57' and bool(re.match(r'4[23]\d|414G|UTIL',str(a['LandUseCode'] or '').upper()))
 norm=lambda s:re.sub(r'\s+',' ',(s or '').upper()).strip()
 TR={'Allowed/Conditional':'y','Public Hearing':'h','Prohibited':'n'}
 def rule(a,n):
@@ -65,10 +69,10 @@ def one(slug):
             if part.is_empty or part.geom_type!='Polygon': continue
             r=part.representative_point();h=[int(i) for i in tr.query(r) if lp[int(i)].contains(r)] if tr else []
             if h: q['on'][min(h,key=lambda i:lp[i].area)]+=part.area
-    row=[0]*len(lots);same=asked=0;hold=[None]*len(lots);tot=ex=0;npos=0
+    row=[0]*len(lots);same=asked=0;hold=[None]*len(lots);tot=ex=ut=0;npos=0
     for q in P.values():
-        a=q['a'];v=a['TaxTotal'] or 0;e=exempt(a);tot+=v;ex+=v*e;npos+=v>0
-        if a['StreetAddress'] and v>0 and not e:
+        a=q['a'];v=a['TaxTotal'] or 0;e=exempt(a);u_=utility(a);ut+=v*u_;tot+=v*(not u_);ex+=v*(e and not u_);npos+=v>0
+        if a['StreetAddress'] and v>0 and not e and a['SLUC'] in ('11','12','14'):
             n=norm(a['StreetAddress']);b=byadr.get(n);byadr[n]=None if n in byadr and b!=v else v
         if not q['on'] or v<=0: continue
         main,_=q['on'].most_common(1)[0]
@@ -87,7 +91,8 @@ def one(slug):
         if len(u)>1: row[i].append(len(u))
     full=sum(1 for r in row if r and (r[0] or r[3]==2));share=full/len(lots) if lots else npos/max(1,len(P));r=(tot-ex)/tax['v'];match=same/asked if asked else None
     # judged on the taxable property only
-    k='none' if share<.6 or r<.3 else 'ok' if .88<=r<=1.12 else 'old' if r<.88 else 'over'
+    rt=tot/tax['v'];moved=sum(bool(q['a']['TaxTotalChange']) for q in P.values())/max(1,len(P))
+    k=CHECKED.get(slug) or ('none' if share<.6 or r<.3 else 'over' if r>1.12 else 'ok' if r>=.88 else 'old' if rt<.7 and share>=.93 and moved<.7 else 'low')
     va={}
     for x in adr:
         if x[4]<0:
@@ -95,6 +100,7 @@ def one(slug):
             if v: va[x[0]]=round(v)
     o={'ver':net['ver'],'k':k,'r':round(r,3),'lots':row if k!='none' else []}
     if va and k!='none': o['adr']=va
+    if slug=='exeter': o['chk']='Of 3,541 lots compared with the town\'s own list, 3,524 matched exactly.'
     dump(OUT/slug/'values.json',o)
     # zoning: whichever district covers most of the lot
     Z=[(a,g) for a,g in ZN if (key(a['Jurisdiction'])==key(C['name']) or key(a['Jurisdiction']) not in OTHER) and g.intersects(TB[slug])];zt=STRtree([g for _,g in Z]);names=[];idx={};zl=[];two=0;own=0
@@ -119,7 +125,8 @@ def one(slug):
     f=1/r if k=='old' else 1;S=collections.defaultdict(list)
     for q in P.values():
         a=q['a'];v=(a['TaxTotal'] or 0)*f;y=a['YearBuiltActual'] or 0;s=a['StructureAreaNet'] or 0;c=a['SLUC'];lc=str(a['LandUseCode'] or '')
-        if k in('none',) or exempt(a) or v<20000: continue
+        if k=='none' or (k=='low' and r<.7) or exempt(a) or utility(a) or v<20000: continue
+        if str(c)[:1]=='1': S['resv'].append(v)
         if c=='11' and s>400: S['home'].append(v);(S['home2010'] if y>=2010 else S['home2000'] if y>=2000 else []).append(v)
         if c=='14' and s>400: S['condo'].append(v);(S['condo2000'] if y>=2000 else []).append(v)
         if c=='13' and s>3000: S['apt'].append(v/s);(S['apt1990'] if y>=1990 else []).append(v/s)
@@ -127,7 +134,7 @@ def one(slug):
         if c=='34' and s>2000: S['ind'].append(v/s)
         if c in('33','34','35','44','45') : S['bizv'].append(v);S['bizs'].append(s)
         S['allv'].append(v)
-    dump(ROOT/f'raw/stats/{slug}.json',{'slug':slug,'name':C['name'],'k':k,'r':r,'share':share,'match':match,'n':len(P),'lots':len(lots),'zoned':sum(z>=0 for z in zl)/max(1,len(zl)),'districts':len(names),'other_j':own,'two':two,'adr':len(va),'med':{a:[len(b),st.median(b)] for a,b in S.items() if b},'sum':{a:sum(S[a]) for a in('bizv','bizs','allv')}})
+    dump(ROOT/f'raw/stats/{slug}.json',{'slug':slug,'name':C['name'],'k':k,'r':r,'share':share,'match':match,'n':len(P),'lots':len(lots),'zoned':sum(z>=0 for z in zl)/max(1,len(zl)),'districts':len(names),'other_j':own,'two':two,'adr':len(va),'med':{a:[len(b),st.median(b)] for a,b in S.items() if b},'sum':{a:sum(S[a]) for a in('resv','allv')}})
     return slug,k,round(r,2),round(share,2),round(match,3) if match is not None else None,len(lots),round(sum(z>=0 for z in zl)/max(1,len(zl)),2),len(names),len(va)
 def load():
     global ZN,TB,KEEP,MIX,OTHER

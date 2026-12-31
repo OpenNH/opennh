@@ -24,12 +24,13 @@ for (const s of here) {
       if (v && !v.piece) { assert.ok(Number.isFinite(v.v) && v.v >= 0); sum += v.v; }
     });
     // what the page shows, added up, must land near the taxable total the state certified for 2025
-    if (net.lots.length && V.k !== 'none' && V.k !== 'over') {
+    // raised towns are left out: they are scaled to that total, so matching it would prove nothing
+    if (net.lots.length && V.k === 'ok' && !V.chk) {
       const r = sum / T.v; low = Math.min(low, r); high = Math.max(high, r);
-      assert.ok(r > .8 && r < 1.15, 'shown values are ' + r.toFixed(2) + ' of the state total');
+      assert.ok(r > .8 && r < 1.15 * T.vu / T.v, 'shown values are ' + r.toFixed(2) + ' of the state total');
     }
   } catch (e) { bad.push(s + ': ' + e.message.split('\n')[0]); }
 }
-console.log(here.length, 'towns,', lots, 'lots,', valued, 'with a value on record,', zoned, 'with a zoning district', kinds, '| shown values run', low.toFixed(2), 'to', high.toFixed(2), 'of the state total');
+console.log(here.length, 'towns,', lots, 'lots,', valued, 'with a value on record,', zoned, 'with a zoning district', kinds, '| in the ok towns, shown values run', low.toFixed(2), 'to', high.toFixed(2), 'of the state total');
 for (const b of bad) console.log('  PROBLEM', b);
 process.exit(bad.length || !here.length ? 1 : 0);
