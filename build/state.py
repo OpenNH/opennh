@@ -37,8 +37,8 @@ LOTS={**{n:dict(sea=1) for n in('SEABROOK','HAMPTON','NORTH HAMPTON','RYE','NEW 
 slugs={}
 for n in G:   # one small settings file per town; only written when missing, so a hand fix is never lost
     if n.upper() in EMPTY: continue
-    sl=re.sub(r'[^a-z]+','-',n.lower().replace("'",'')).strip('-');slugs[n]=sl;q=ROOT/'towns'/f'{sl}.json';C=json.loads(q.read_text()) if q.exists() else {'slug':sl,'name':n}
-    C|=LOTS.get(n.upper(),{});C.pop('coop',0);C.pop('coop_src',0);C|=({'coop':COOP[n]} if n in COOP else {});dump(q,C)
+    sl=re.sub(r'[^a-z]+','-',n.lower().replace("'",'')).strip('-');slugs[n]=sl;q=ROOT/'towns'/f'{sl}.json';was=json.loads(q.read_text()) if q.exists() else None;C=dict(was or {'slug':sl,'name':n})
+    C|=LOTS.get(n.upper(),{});C.pop('coop',0);C.pop('coop_src',0);C|=({'coop':COOP[n]} if n in COOP else {});C==was or dump(q,C)
 print('towns with lot data',len(slugs),'sharing schools',len(COOP))
 geo=[(n,unary_union([polys(q) for q in qs]),qs[0]['attributes']) for n,qs in G.items()]
 cov=shapely.coverage_simplify([g for _,g,_ in geo],60) if hasattr(shapely,'coverage_simplify') else [g.simplify(45) for _,g,_ in geo]
