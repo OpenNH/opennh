@@ -112,5 +112,5 @@ def index():
         s=p.get('s');e={'n':p['n'],'c':[p['c'][0]*10-CX,CY-p['c'][1]*10],'p':[[v*10-CX if n%2==0 else CY-v*10 for n,v in enumerate(r)] for r in p['p']]};e['c'].append(round(float(H[min(HH-1,(OY-p['c'][1]*10)//20),min(WH-1,(p['c'][0]*10-OX)//20)])))
         if s: k=json.load(open(T/s/'ground/tiles.json'));g=json.load(open(T/s/'geo.json'));e.update(s=s,o=[g['E0']-CX,CY-g['N0']],g=[g['E0']-CX+k['x0'],CY-g['N0']+k['z0']],h=' '.join(k['have']),b=[[round(v-CX if n%2==0 else CY-v) for n,v in enumerate([c for xy in Polygon(r).simplify(4).exterior.coords[:-1] for c in xy])] for r in RI[s]])
         o.append(e)
-    dump(OUT/'index.json',{'x':OX-CX,'z':CY-OY,'e':E,'top':TOP,'levels':[' '.join(l) for l in q['levels']],'things':' '.join(q['things']),'towns':o});print('index KB',(OUT/'index.json').stat().st_size//1000)
+    dump(OUT/'index.json',{'x':OX-CX,'z':CY-OY,'e':E,'top':TOP,'levels':[' '.join(l) for l in q['levels']],'things':' '.join(q['things']),'towns':o,**({'hills':json.load(open(R/'hills.json'))} if (R/'hills.json').exists() else {})});print('index KB',(OUT/'index.json').stat().st_size//1000)
 if __name__=='__main__': [dict(mosaic=mosaic,tiles=tiles,index=index)[a]() for a in sys.argv[1:] if a[0]!='-']
