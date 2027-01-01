@@ -30,7 +30,8 @@ Then open http://localhost:8800. The page runs from your copy, and the town file
 |---|---|
 | `site/` | The page. Plain JavaScript and [three.js](https://threejs.org), with no build step. |
 | `site/js/bill.js` | The tax math, with every starting figure and its source. |
-| `site/js/map.js` | The 3D map. |
+| `site/js/map.js` | The 3D map of one town. |
+| `site/js/whole.js` | The whole state on one map, for looking. Its files come from `build/state_bake.py` and `build/state_hills.py`, and `node test/whole.mjs` checks it. |
 | `build/` | Python that turns public records into town files. |
 | `towns/` | One small settings file per town. |
 | `test/` | Checks for the tax math, the built towns and the page. |
