@@ -41,7 +41,7 @@ To build a town from public records, see [docs/building-a-town.md](docs/building
 
 - Costs are rough planning figures, not bids. Building values and town service costs start from the town's own figures, or from other New Hampshire towns where it has too few buildings to go by. Each one says which. Road and sidewalk costs are not town figures.
 - Traffic is not modeled.
-- Wall colors, windows and tree types are made up. Lot lines are for looking, not for legal use.
+- Wall colors, windows and tree types are made up, except at colleges. There, outlines come from OpenStreetMap, heights and roof shapes from the state laser survey, and walls from building descriptions listed in `build/campus.json`. Each listed wall is marked sure, likely or guess, and almost half are guesses. Lot lines are for looking, not for legal use.
 - Where towns share a school district, the school part of the tax is left out.
 
 ## License

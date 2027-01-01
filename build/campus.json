@@ -1,0 +1,4066 @@
+{
+ "styles": {
+  "brick": {
+   "f": 1,
+   "wall": "8b5444",
+   "trim": "ece9e0",
+   "mt": 0
+  },
+  "modern": {
+   "f": 5,
+   "wall": "8f5240",
+   "trim": "d8d5cc",
+   "mt": 1
+  }
+ },
+ "also": {
+  "River Valley Community College": "River Valley Community College",
+  "Hillcrest Building": "Dartmouth College",
+  "Antioch University New England": "Antioch University",
+  "New Hampshire Institute of Art": "New Hampshire Institute of Art"
+ },
+ "campus": {
+  "Dartmouth College": {
+   "style": "brick",
+   "tops": {
+    "Baker Library": [
+     {
+      "y": 17,
+      "clock": [
+       36.2,
+       1.9,
+       4.35
+      ],
+      "s": [
+       [
+        0,
+        5.6,
+        5.6,
+        12,
+        "8b5444"
+       ],
+       [
+        0,
+        5.9,
+        5.9,
+        0.7,
+        "f3f1ea"
+       ],
+       [
+        0,
+        4.3,
+        4.3,
+        9.5,
+        "f3f1ea"
+       ],
+       [
+        0,
+        4.7,
+        4.7,
+        0.6,
+        "f3f1ea"
+       ],
+       [
+        8,
+        3.5,
+        3.5,
+        5.5,
+        "f3f1ea"
+       ],
+       [
+        8,
+        3.8,
+        3.8,
+        0.5,
+        "f3f1ea"
+       ],
+       [
+        8,
+        2.3,
+        2.3,
+        3.6,
+        "8a9490"
+       ],
+       [
+        8,
+        2.6,
+        1.2,
+        1.8,
+        "6f9a86"
+       ],
+       [
+        8,
+        1.2,
+        0.06,
+        8.5,
+        "6f9a86"
+       ]
+      ]
+     }
+    ],
+    "Dartmouth Hall": [
+     {
+      "y": 15.6,
+      "s": [
+       [
+        0,
+        2.2,
+        2.2,
+        3.4,
+        "f3f1ea"
+       ],
+       [
+        0,
+        2.5,
+        2.5,
+        0.35,
+        "f3f1ea"
+       ],
+       [
+        8,
+        1.7,
+        1.7,
+        3,
+        "dfe3e0"
+       ],
+       [
+        8,
+        1.95,
+        1.95,
+        0.3,
+        "f3f1ea"
+       ],
+       [
+        8,
+        1.6,
+        0.9,
+        1.1,
+        "7d8a86"
+       ],
+       [
+        8,
+        0.9,
+        0.05,
+        2.2,
+        "7d8a86"
+       ]
+      ]
+     }
+    ],
+    "Heating & Electric Plant": [
+     {
+      "y": 8,
+      "s": [
+       [
+        16,
+        2.1,
+        1.5,
+        33,
+        "9a6a58"
+       ]
+      ]
+     }
+    ]
+   },
+   "by": {
+    "Dartmouth Hall": {
+     "wall": "f4f2ea",
+     "trim": "ffffff",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://en.wikipedia.org/wiki/Dartmouth_Hall"
+    },
+    "Wentworth Hall": {
+     "wall": "f4f2ea",
+     "trim": "ffffff",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://thedartmouth.com/article/2019/08/architectural-landscape-reflects-changes-over-dartmouths-history"
+    },
+    "Thornton Hall": {
+     "wall": "f4f2ea",
+     "trim": "ffffff",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://thedartmouth.com/article/2019/08/architectural-landscape-reflects-changes-over-dartmouths-history"
+    },
+    "Reed Hall": {
+     "wall": "f4f2ea",
+     "trim": "ffffff",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://thedartmouth.com/article/2019/08/architectural-landscape-reflects-changes-over-dartmouths-history"
+    },
+    "Baker Library": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://campus-services.dartmouth.edu/sites/campus_services.prod/files/campus_services/wysiwyg/bakerhistory.pdf"
+    },
+    "Sanborn House": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Carpenter Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Berry Library": {
+     "wall": "8f4a3a",
+     "trim": "d8d2c4",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Carson Hall": {
+     "wall": "95594a",
+     "trim": "d8d2c4",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Hood Museum of Art": {
+     "wall": "d9d6ce",
+     "trim": "b9b6ae",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://www.dezeen.com/2019/01/24/tod-williams-billie-tsien-dartmouth-hood-museum/amp/"
+    },
+    "Hopkins Center for the Arts": {
+     "wall": "95594a",
+     "trim": "e6e2d8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.architecturalrecord.com/articles/17820-the-hopkins-center-dartmouths-wallace-harrisondesigned-arts-hub-reopens-after-transformative-revamp"
+    },
+    "Black Family Visual Arts Center": {
+     "wall": "8a6f4e",
+     "trim": "998f83",
+     "f": 5,
+     "mt": 4,
+     "sure": "sure",
+     "src": "https://campus-services.dartmouth.edu/node/1426"
+    },
+    "Class of 1982 Engineering and Computer Science Center": {
+     "wall": "95594a",
+     "trim": "8a8d8f",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://hga.com/projects/dartmouth-college/"
+    },
+    "Irving Institute": {
+     "wall": "9fb4ba",
+     "trim": "c8ccca",
+     "f": 5,
+     "mt": 2,
+     "sure": "sure",
+     "src": "https://irving.dartmouth.edu/about/about-institute/irving-institute-building"
+    },
+    "Class of 1978 Life Sciences Center": {
+     "wall": "95594a",
+     "trim": "a8a796",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://engr.psu.edu/AE/THESIS/portfolios/2015/wvy5021/building statistics.html"
+    },
+    "Anonymous Hall": {
+     "wall": "b5735a",
+     "trim": "9aa3a5",
+     "f": 5,
+     "mt": 2,
+     "sure": "sure",
+     "src": "https://www.archpaper.com/2021/03/facades-dartmouth-1960s-anonymous-hall-2030-overhaul/?amp=1"
+    },
+    "Rollins Chapel": {
+     "wall": "a8877a",
+     "trim": "7d4438",
+     "f": 4,
+     "mt": 4,
+     "plain": 1,
+     "sure": "sure",
+     "src": "https://archive.dartmouthalumnimagazine.com/article/2008/9/1/halls-of-name"
+    },
+    "Wilson Hall": {
+     "wall": "74382e",
+     "trim": "ae8675",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://archive.dartmouthalumnimagazine.com/article/1943/1/1/iv-wilson-hall"
+    },
+    "Bartlett Hall": {
+     "wall": "7d4034",
+     "trim": "ae8675",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.thedartmouth.com/article/1993/05/designing-a-college-how-dartmouth-grew-up-and-why-it-looks-like-it-does"
+    },
+    "Heating & Electric Plant": {
+     "wall": "7d4034",
+     "trim": "ae8f7e",
+     "f": 3,
+     "mt": 9,
+     "sure": "likely",
+     "src": "https://dartmo.com/?p=6852"
+    },
+    "Hanover Inn Dartmouth": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://www.historichotels.org/us/hotels-resorts/hanover-inn-dartmouth/history"
+    },
+    "Alumni Gymnasium": {
+     "wall": "7d4034",
+     "trim": "e6dfd0",
+     "f": 3,
+     "mt": 9,
+     "sure": "sure",
+     "src": "https://archive.dartmouthalumnimagazine.com/article/1911/2/1/concerning-the-gymnasium"
+    },
+    "Webster Hall": {
+     "wall": "8f4a3a",
+     "trim": "e2dccb",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://campus-services.dartmouth.edu/projects/projects-construction/webster-hall-exterior-improvements"
+    },
+    "Parkhurst Hall": {
+     "wall": "7d4034",
+     "trim": "e6dfd0",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "McNutt Hall": {
+     "wall": "7d4034",
+     "trim": "e6dfd0",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Robinson Hall": {
+     "wall": "7d4034",
+     "trim": "e6dfd0",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Wilder Hall": {
+     "wall": "7d4034",
+     "trim": "e6dfd0",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "New Hampshire Hall": {
+     "wall": "7d4034",
+     "trim": "e6dfd0",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Hitchcock Hall": {
+     "wall": "7d4034",
+     "trim": "e6dfd0",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Collis Student Center": {
+     "wall": "7d4034",
+     "trim": "f1ede2",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "North Massachusetts Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Middle Massachusetts Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "South Massachusetts Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "North Fayerweather Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://admissions.dartmouth.edu/node/60946"
+    },
+    "Middle Fayerweather Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://admissions.dartmouth.edu/node/60946"
+    },
+    "South Fayerweather Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://admissions.dartmouth.edu/node/60946"
+    },
+    "Gile Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://dartmo.com/archives/category/north-campus/kemenyhaldeman"
+    },
+    "Lord Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Streeter Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Wheeler Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Richardson Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Topliff Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Russell Sage Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Butterfield Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Ripley Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Smith Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Woodward Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Silsby Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Steele Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Class of 1953 Commons": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Tuck Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Chase Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Woodbury Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Stell Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Dick's House": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Shabazz Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Fahey Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "McLane Hall": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Kemeny Hall": {
+     "wall": "95594a",
+     "trim": "b9b4aa",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://brunercott.com/projects/kemeny-hall-haldeman-center/"
+    },
+    "Haldeman Center": {
+     "wall": "95594a",
+     "trim": "b9b4aa",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://brunercott.com/projects/kemeny-hall-haldeman-center/"
+    },
+    "Berry Hall": {
+     "wall": "95594a",
+     "trim": "efece3",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmo.com/archives/category/north-campus/kemenyhaldeman"
+    },
+    "Bildner Hall": {
+     "wall": "95594a",
+     "trim": "efece3",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmo.com/archives/category/north-campus/kemenyhaldeman"
+    },
+    "Rauner Hall": {
+     "wall": "95594a",
+     "trim": "efece3",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmo.com/archives/category/north-campus/kemenyhaldeman"
+    },
+    "Byrne II Hall": {
+     "wall": "95594a",
+     "trim": "efece3",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmo.com/archives/category/north-campus/kemenyhaldeman"
+    },
+    "Goldstein Hall": {
+     "wall": "95594a",
+     "trim": "efece3",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmo.com/archives/category/north-campus/kemenyhaldeman"
+    },
+    "Thomas Hall": {
+     "wall": "95594a",
+     "trim": "efece3",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmo.com/archives/category/north-campus/kemenyhaldeman"
+    },
+    "Moore Psychology Building": {
+     "wall": "95594a",
+     "trim": "ded8c9",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Rockefeller Center": {
+     "wall": "95594a",
+     "trim": "ded8c9",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "MacLean Engineering Sciences Center": {
+     "wall": "95594a",
+     "trim": "b9b4aa",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Raether Hall": {
+     "wall": "95594a",
+     "trim": "a2a594",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://tuck.dartmouth.edu/news/articles/dedicated-to-the-future"
+    },
+    "Achtmeyer Hall": {
+     "wall": "95594a",
+     "trim": "a2a594",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://tuck.dartmouth.edu/news/articles/dedicated-to-the-future"
+    },
+    "Pineau-Valencienne Hall": {
+     "wall": "95594a",
+     "trim": "a2a594",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://tuck.dartmouth.edu/news/articles/dedicated-to-the-future"
+    },
+    "Whittemore Hall": {
+     "wall": "95594a",
+     "trim": "e6dfd0",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmouthalumnimagazine.com/node/2709"
+    },
+    "Blunt Alumni Center": {
+     "wall": "8f4a3a",
+     "trim": "efece3",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/archives/category/boathouse"
+    },
+    "Murdough Center": {
+     "wall": "95594a",
+     "trim": "b5aea2",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://dartmo.com/archives/category/boathouse"
+    },
+    "McCulloch Hall": {
+     "wall": "95594a",
+     "trim": "e6e0d2",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Andres Hall": {
+     "wall": "95594a",
+     "trim": "e6e0d2",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Morton Hall": {
+     "wall": "95594a",
+     "trim": "e6e0d2",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Zimmerman Hall": {
+     "wall": "95594a",
+     "trim": "e6e0d2",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Cummings Hall": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Sudikoff Hall": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Burke Laboratory": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Byrne Dining Hall": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Buchanan Hall": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Remsen Medical Sciences Building": {
+     "wall": "95594a",
+     "trim": "b5aea2",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Vail Medical Sciences Building": {
+     "wall": "95594a",
+     "trim": "b5aea2",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Kellogg Hall": {
+     "wall": "95594a",
+     "trim": "b5aea2",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Fairchild Physical Sciences Center": {
+     "wall": "95594a",
+     "trim": "b5aea2",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings",
+     "flat": 1
+    },
+    "Bissell Hall": {
+     "wall": "95594a",
+     "trim": "d5d0c4",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Cohen Hall": {
+     "wall": "95594a",
+     "trim": "d5d0c4",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Little Hall": {
+     "wall": "95594a",
+     "trim": "d5d0c4",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Brown Hall": {
+     "wall": "95594a",
+     "trim": "d5d0c4",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Bissell/Cohen Lounge": {
+     "wall": "9fb0b3",
+     "trim": "d5d0c4",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess"
+    },
+    "Brown/Little Lounge": {
+     "wall": "9fb0b3",
+     "trim": "d5d0c4",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess"
+    },
+    "French Hall": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Judge Hall": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Leverone Field House": {
+     "wall": "b8b2a6",
+     "trim": "8f8a80",
+     "f": 3,
+     "mt": 14,
+     "sure": "likely",
+     "src": "https://structurae.net/structures/leverone-field-house"
+    },
+    "Thompson Arena": {
+     "wall": "b8b2a6",
+     "trim": "8f8a80",
+     "f": 3,
+     "mt": 14,
+     "sure": "likely",
+     "src": "https://dartmouthsports.com/facilities/thompson-arena/8"
+    },
+    "Graham Indoor Practice Facility": {
+     "wall": "8d9194",
+     "trim": "5f6467",
+     "f": 3,
+     "mt": 11,
+     "sure": "sure",
+     "src": "https://www.sasaki.com/?p=17919"
+    },
+    "Reilly Pavilion": {
+     "wall": "8d9194",
+     "trim": "5f6467",
+     "f": 3,
+     "mt": 11,
+     "sure": "guess"
+    },
+    "Alexis Boss Tennis Center": {
+     "wall": "a9aca8",
+     "trim": "6f7472",
+     "f": 3,
+     "mt": 11,
+     "sure": "guess"
+    },
+    "Berry Sports Center": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "Floren Varsity House": {
+     "wall": "95594a",
+     "trim": "cfc8ba",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "Davis Varsity House": {
+     "wall": "8f4a3a",
+     "trim": "f1ede2",
+     "f": 3,
+     "mt": 9,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "West Stands": {
+     "wall": "7d4034",
+     "trim": "d8d2c4",
+     "f": 3,
+     "mt": 9,
+     "sure": "sure",
+     "src": "https://www.engelberth.com/portfolio/dartmouth-college-memorial-field-west-stands-renovation/"
+    },
+    "East Stands": {
+     "wall": "a3a7a8",
+     "trim": "7b7f80",
+     "f": 3,
+     "mt": 11,
+     "sure": "guess"
+    },
+    "House Center A": {
+     "wall": "eeeeea",
+     "trim": "9a9d9c",
+     "f": 5,
+     "mt": 2,
+     "sure": "sure",
+     "src": "https://architizer.com/projects/dartmouth-college-house-center-pilots/"
+    },
+    "House Center B": {
+     "wall": "8b8f8e",
+     "trim": "5f6362",
+     "f": 5,
+     "mt": 2,
+     "sure": "sure",
+     "src": "https://architizer.com/projects/dartmouth-college-house-center-pilots/"
+    },
+    "Friends of Dartmouth Rowing Boathouse": {
+     "wall": "8a8272",
+     "trim": "efece3",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://www.athleticbusiness.com/project-galleries/architectural-showcase/a3HxJkeodm/friends-of-dartmouth-rowing-boathouse-and-training-facility"
+    },
+    "Fuller Boathouse": {
+     "wall": "8a8272",
+     "trim": "efece3",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Aquinas House Catholic Student Center": {
+     "wall": "95594a",
+     "trim": "e0dacc",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Roth Center for Jewish Life": {
+     "wall": "95594a",
+     "trim": "e0dacc",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "The Lodge": {
+     "wall": "95594a",
+     "trim": "e0dacc",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Channing Cox Hall": {
+     "wall": "95594a",
+     "trim": "e0dacc",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Maxwell Hall": {
+     "wall": "95594a",
+     "trim": "e0dacc",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Sarner Underground": {
+     "wall": "95594a",
+     "trim": "e0dacc",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Grounds Labor Building": {
+     "wall": "a39a8c",
+     "trim": "6f6a62",
+     "f": 5,
+     "mt": 7,
+     "sure": "guess"
+    },
+    "McKenzie Shops": {
+     "wall": "a39a8c",
+     "trim": "6f6a62",
+     "f": 5,
+     "mt": 7,
+     "sure": "guess"
+    },
+    "Facilities Operations & Management Warehouse": {
+     "wall": "a39a8c",
+     "trim": "6f6a62",
+     "f": 5,
+     "mt": 7,
+     "sure": "guess"
+    },
+    "Dartmouth Organic Farm - Big White Barn": {
+     "wall": "f2efe6",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Dartmouth Outing Club House": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Corey Ford Rugby Clubhouse": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Montgomery House": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Triangle House": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "South Faculty House": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "West Faculty House": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "South Fairbanks Hall": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Alpha Xi Delta": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Sigma Phi Epsilon": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Kappa Delta": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Alpha Phi": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Winfred-Raven House": {
+     "wall": "8f4a3a",
+     "trim": "f1ede2",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "North Fairbanks Hall": {
+     "wall": "8f4a3a",
+     "trim": "f1ede2",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Dartmouth Campus Safety": {
+     "wall": "8f4a3a",
+     "trim": "f1ede2",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Phi Tau": {
+     "wall": "8f4a3a",
+     "trim": "f1ede2",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Dragon Secret Society": {
+     "wall": "8f4a3a",
+     "trim": "f1ede2",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "President's House": {
+     "wall": "8f4a3a",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Alpha Delta": {
+     "wall": "8f4a3a",
+     "trim": "f6f3ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Chi Heorot": {
+     "wall": "8f4a3a",
+     "trim": "f6f3ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "The Tabard": {
+     "wall": "8f4a3a",
+     "trim": "f6f3ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Chi Gamma Epsilon": {
+     "wall": "8f4a3a",
+     "trim": "f6f3ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Beta Alpha Omega": {
+     "wall": "8f4a3a",
+     "trim": "f6f3ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Bones Gate": {
+     "wall": "8f4a3a",
+     "trim": "f6f3ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Zeta Psi": {
+     "wall": "8f4a3a",
+     "trim": "f6f3ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://en.wikipedia.org/wiki/Dartmouth_College_fraternities_and_sororities"
+    },
+    "Kappa Pi Kappa": {
+     "wall": "8f4a3a",
+     "trim": "f6f3ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Alpha Theta": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Phi Delta Alpha": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://dartmo.com/halls/hallscontent7.html"
+    },
+    "Panarchy": {
+     "wall": "f2efe6",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Alpha Chi Alpha": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Kappa Delta Epsilon": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    },
+    "Chi Delta": {
+     "wall": "ece8dc",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://en.wikipedia.org/wiki/List_of_Dartmouth_College_buildings"
+    }
+   },
+   "fix": {
+    "Fairchild Physical Sciences Center": {
+     "flat": 1
+    }
+   }
+  },
+  "University of New Hampshire": {
+   "style": "brick",
+   "tops": {
+    "Thompson Hall": [
+     {
+      "y": 9,
+      "clock": [
+       18.6,
+       1.35,
+       3.3
+      ],
+      "s": [
+       [
+        0,
+        3.25,
+        3.25,
+        12.2,
+        "95604c"
+       ],
+       [
+        0,
+        3.5,
+        3.5,
+        0.5,
+        "b9b2a4"
+       ],
+       [
+        "open",
+        3.1,
+        3.6,
+        "95604c"
+       ],
+       [
+        0,
+        3.6,
+        3.6,
+        0.4,
+        "b9b2a4"
+       ],
+       [
+        0,
+        3.6,
+        0.1,
+        5.6,
+        "55595c"
+       ]
+      ]
+     }
+    ]
+   },
+   "by": {
+    "Thompson Hall": {
+     "wall": "86402f",
+     "trim": "b58f84",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96001468_text"
+    },
+    "Murkland Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://lbpa.com/project/murkland-hall/"
+    },
+    "Hamilton Smith Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://unhmagazine.unh.edu/f06/makeover_pf.html"
+    },
+    "Congreve Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://www.unhmagazine.unh.edu/w05/campuscompass_2.html"
+    },
+    "Scott Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://www.unhmagazine.unh.edu/w05/campuscompass_2.html"
+    },
+    "Paul College": {
+     "wall": "96503f",
+     "trim": "b9b5ad",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://world-architects.com/ca/architecture-news/reviews/peter-t-paul-college-of-business-and-economics"
+    },
+    "Rudman Hall": {
+     "wall": "96503f",
+     "trim": "b9b5ad",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://unhmagazine.unh.edu/w05/campuscompass_3.html"
+    },
+    "Spaulding Life Sciences": {
+     "wall": "8f4438",
+     "trim": "c9cac8",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://www.unh.edu/facilities/sites/default/files/media/2021-07/spaulding-hall-expansion-presentation-2019.pdf"
+    },
+    "Smith Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.unhmagazine.unh.edu/w05/campuscompass_2.html"
+    },
+    "New Hampshire Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://theclio.com/entry/166130"
+    },
+    "Haaland Hall": {
+     "wall": "af6241",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://library.unh.edu/find/archives/buildings/student-residences"
+    },
+    "Peterson Hall": {
+     "wall": "af6241",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Handler Hall": {
+     "wall": "af6241",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://library.unh.edu/find/archives/buildings/student-residences"
+    },
+    "Christensen Hall": {
+     "wall": "7a4636",
+     "trim": "b5ada0",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://files.portsmouthnh.gov/files/mcintyreproject/mid_20th_century_architecture_nh.pdf"
+    },
+    "Williamson Hall": {
+     "wall": "7a4636",
+     "trim": "b5ada0",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://files.portsmouthnh.gov/files/mcintyreproject/mid_20th_century_architecture_nh.pdf"
+    },
+    "Stoke Hall": {
+     "wall": "a39a8b",
+     "trim": "c4b9a5",
+     "f": 5,
+     "mt": 6,
+     "sure": "guess",
+     "src": "https://files.portsmouthnh.gov/files/mcintyreproject/mid_20th_century_architecture_nh.pdf"
+    },
+    "Conant Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Nesmith Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/academic-buildings-and-properties"
+    },
+    "Morill Hall": {
+     "wall": "85483a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://library.unh.edu/find/archives/buildings/academic-buildings-and-properties"
+    },
+    "Taylor Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://www.unh.edu/leadership/blog/2025/10/proposed-durham-building-closures"
+    },
+    "DeMeritt Hall": {
+     "wall": "85483a",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Dimond Library": {
+     "wall": "85483a",
+     "trim": "b9b5ad",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org",
+     "flat": 1
+    },
+    "Parsons Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Paul Creative Arts Center": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Morse Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Philbrook Hall": {
+     "wall": "7a4636",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://files.portsmouthnh.gov/files/mcintyreproject/mid_20th_century_architecture_nh.pdf"
+    },
+    "Babcock Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Hubbard Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Mills Hall": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Gables S": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Gables N": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Gables A": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Gables B": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Gables C": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Woodside Building GHI": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Woodside building OPQ": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Woodside building LMN": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Woodside Building DEF": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Woodside Building JKL": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Woodside Community Building": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Woodside Building ABC": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "James Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org",
+     "slope": 1
+    },
+    "Hewitt Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Huddleston Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Zais Hall": {
+     "wall": "863e04",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Durham": {
+     "wall": "8f3a2f",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Telecommunications": {
+     "wall": "cccccc",
+     "trim": "f5f5f5",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess",
+     "src": "https://www.openstreetmap.org"
+    },
+    "Hetzel Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.unh.edu/node/1613"
+    },
+    "Fairchild Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://unhmagazine.unh.edu/f06/makeover_pf.html"
+    },
+    "Hood House": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://unhmagazine.unh.edu/f06/makeover_pf.html"
+    },
+    "Pettee Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://unhmagazine.unh.edu/f06/makeover_pf.html"
+    },
+    "Gibbs Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Hunter Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Englehardt Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Sawyer Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Lord Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Randall Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Hitchcock Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "McLaughlin Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Kendall Hall": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Alexander Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Jessie Doe Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Devine Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Horton Social Science Center": {
+     "wall": "b08a78",
+     "trim": "3b3d3d",
+     "f": 5,
+     "mt": 6,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/academic-buildings-and-properties"
+    },
+    "McConnell Hall": {
+     "wall": "b08a78",
+     "trim": "3b3d3d",
+     "f": 5,
+     "mt": 6,
+     "sure": "sure",
+     "src": "https://files.portsmouthnh.gov/files/mcintyreproject/mid_20th_century_architecture_nh.pdf"
+    },
+    "Cole Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Barton Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Putnam Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Health Services": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Memorial Union Building": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "flat": 1
+    },
+    "Stillings Hall": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Kingsbury Hall": {
+     "wall": "96503f",
+     "trim": "a9adae",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/academic-buildings-and-properties"
+    },
+    "Gregg Hall": {
+     "wall": "96503f",
+     "trim": "a9adae",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Holloway Commons": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Jere A. Chase Ocean Engineering": {
+     "wall": "96503f",
+     "trim": "a9adae",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Whittemore Center Arena": {
+     "wall": "a8a8a4",
+     "trim": "6f7678",
+     "f": 3,
+     "mt": 14,
+     "sure": "guess",
+     "src": "https://www.stadiumjourney.com/stadiums/whittemore-center-s1462"
+    },
+    "Field House": {
+     "wall": "96503f",
+     "trim": "f2efe6",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/athletic-facilities"
+    },
+    "Hamel Rec Center": {
+     "wall": "96503f",
+     "trim": "a9adae",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/athletic-facilities",
+     "slope": 1
+    },
+    "Greenhouses": {
+     "wall": "cfdcd8",
+     "trim": "e8ebea",
+     "f": 3,
+     "mt": 10,
+     "sure": "guess"
+    },
+    "Service Building": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 7,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/administrative-and-campus-life"
+    },
+    "Transportation Building": {
+     "wall": "a7a9a6",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 7,
+     "sure": "guess"
+    },
+    "UNH Cogeneration Facility": {
+     "wall": "96503f",
+     "trim": "a9adae",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "UNH/Durham Water Treatment Plant": {
+     "wall": "96503f",
+     "trim": "a9adae",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "Phillbrook Chiller Plant": {
+     "wall": "96503f",
+     "trim": "a9adae",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "New England Center - Kellogg Tower": {
+     "wall": "8b9384",
+     "trim": "bc9a80",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://files.portsmouthnh.gov/files/mcintyreproject/mid_20th_century_architecture_nh.pdf"
+    },
+    "New England Center - Adams Tower": {
+     "wall": "8b9384",
+     "trim": "bc9a80",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://files.portsmouthnh.gov/files/mcintyreproject/mid_20th_century_architecture_nh.pdf"
+    },
+    "Skoglund Livestock Activities Center": {
+     "wall": "d9d6cc",
+     "trim": "f2efe6",
+     "f": 3,
+     "mt": 11,
+     "sure": "guess"
+    },
+    "Tirrell Light Horse Stable": {
+     "wall": "e8e4d8",
+     "trim": "f2efe6",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "UNH Thompson School Sawmill": {
+     "wall": "8a6f52",
+     "trim": "a08d79",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "USDA Forest Service": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "New Hampshire Public Television": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "UNH Police Station": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Ritzman Labatory": {
+     "wall": "96503f",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Institute on Disability": {
+     "wall": "c9c4b6",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess",
+     "flat": 1
+    },
+    "22 Waterworks": {
+     "wall": "c9c4b6",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess"
+    },
+    "New Hampshire Fish and Game Region 3": {
+     "wall": "c9c4b6",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess"
+    },
+    "Elliot Alumni Center": {
+     "wall": "8b7a66",
+     "trim": "5f5346",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/administrative-and-campus-life"
+    },
+    "Hall House": {
+     "wall": "8c7357",
+     "trim": "5f4d3c",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/student-residences"
+    },
+    "Marston House": {
+     "wall": "8c7357",
+     "trim": "5f4d3c",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/student-residences"
+    },
+    "Richardson House": {
+     "wall": "8c7357",
+     "trim": "5f4d3c",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/student-residences"
+    },
+    "Eaton House": {
+     "wall": "8c7357",
+     "trim": "5f4d3c",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://library.unh.edu/find/archives/buildings/student-residences"
+    },
+    "The Phillinder": {
+     "wall": "b9b2a4",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess"
+    },
+    "10 Academic Way": {
+     "wall": "8f4a3a",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Leawood Orchards": {
+     "wall": "d8d4c8",
+     "trim": "f2efe6",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    }
+   },
+   "fix": {
+    "James Hall": {
+     "slope": 1
+    },
+    "Hamel Rec Center": {
+     "slope": 1
+    },
+    "Dimond Library": {
+     "flat": 1
+    },
+    "Memorial Union Building": {
+     "flat": 1
+    },
+    "Institute on Disability": {
+     "flat": 1
+    },
+    "Thompson Hall": {
+     "trim": "b58f84"
+    }
+   }
+  },
+  "Keene State College": {
+   "style": "brick",
+   "by": {
+    "Spaulding Gymnasium": {
+     "wall": "6f4a40",
+     "trim": "9b9b98",
+     "f": 3,
+     "mt": 9,
+     "sure": "sure",
+     "src": "https://archinect.com/firms/project/91318/ksc-recreation-center/150042120"
+    },
+    "Redfern Arts Center": {
+     "wall": "8a4c3c",
+     "trim": "b9b4a8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Putnam Science Center": {
+     "wall": "8f4a3a",
+     "trim": "c9c4b8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "TDS Center": {
+     "wall": "8f4a3a",
+     "trim": "a9adb0",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Zorn Dining Commons": {
+     "wall": "8f4a3a",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Lloyd P. Young Student Center": {
+     "wall": "8f4a3a",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Mason Library": {
+     "wall": "8f4a3a",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Media Arts Center": {
+     "wall": "8f4a3a",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Thorne-Sagendorph Art Gallery": {
+     "wall": "8f4a3a",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Cohen Center for Holocaust and Genocide Studies": {
+     "wall": "c9bda6",
+     "trim": "a9adb0",
+     "f": 5,
+     "mt": 1,
+     "sure": "sure",
+     "src": "https://perrydean.com/keene-state-cohen-center"
+    },
+    "Elliot Center": {
+     "wall": "8c4a3b",
+     "trim": "d6d1c6",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://en.wikipedia.org/wiki/Elliot_Mansion"
+    },
+    "Carle Hall": {
+     "wall": "8f4a3a",
+     "trim": "d9d4c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Holloway Hall": {
+     "wall": "8f4a3a",
+     "trim": "d9d4c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "One Butler Court": {
+     "wall": "8f4a3a",
+     "trim": "d9d4c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Pondside I": {
+     "wall": "8f4a3a",
+     "trim": "d9d4c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Pondside II": {
+     "wall": "8f4a3a",
+     "trim": "d9d4c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Pondside III": {
+     "wall": "8f4a3a",
+     "trim": "d9d4c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Living Learning Commons": {
+     "wall": "8f4a3a",
+     "trim": "a9adb0",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Alumni Center": {
+     "wall": "8f4a3a",
+     "trim": "e8e4da",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://www.eckmanconstruction.com/?p=59"
+    },
+    "Rhodes Hall": {
+     "wall": "8f4a3a",
+     "trim": "ece8dc",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Huntress Hall": {
+     "wall": "8f4a3a",
+     "trim": "ece8dc",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Morrison Hall": {
+     "wall": "8f4a3a",
+     "trim": "ece8dc",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Fiske Hall": {
+     "wall": "8f4a3a",
+     "trim": "ece8dc",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Parker Hall": {
+     "wall": "8f4a3a",
+     "trim": "ece8dc",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Fiske Annex": {
+     "wall": "8f4a3a",
+     "trim": "ece8dc",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Heat Plant": {
+     "wall": "84493b",
+     "trim": "b0aca2",
+     "f": 3,
+     "mt": 9,
+     "sure": "likely",
+     "src": "https://www.keene.edu/office/sustain/our-projects/architecture/"
+    },
+    "Hale Building": {
+     "wall": "f1efe8",
+     "trim": "ffffff",
+     "f": 4,
+     "mt": 6,
+     "plain": 1,
+     "sure": "sure",
+     "src": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/76000197_text"
+    },
+    "Presidents House": {
+     "wall": "93503f",
+     "trim": "f2efe6",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://en.wikipedia.org/wiki/President%27s_House_(Keene_State_College)"
+    },
+    "The Putnam Theater": {
+     "wall": "8f4a3a",
+     "trim": "b9b4a8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Whitcomb Building": {
+     "wall": "8f4a3a",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "River Valley Community College": {
+     "wall": "8f4a3a",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Keddy House": {
+     "wall": "8f4a3a",
+     "trim": "ece8dc",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Joslin House": {
+     "wall": "8f4a3a",
+     "trim": "ece8dc",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Proctor House": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Owl's Nest 1": {
+     "wall": "c9c0ab",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Owl's Nest 2": {
+     "wall": "c9c0ab",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Owl's Nest 3": {
+     "wall": "c9c0ab",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Owl's Nest 4": {
+     "wall": "c9c0ab",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Owl's Nest 5": {
+     "wall": "c9c0ab",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Owl's Nest 8": {
+     "wall": "c9c0ab",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Owl's Nest 9": {
+     "wall": "c9c0ab",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    }
+   }
+  },
+  "Saint Anselm College": {
+   "style": "brick",
+   "tops": {
+    "Alumni Hall": [
+     {
+      "y": 20,
+      "s": [
+       [
+        0,
+        3,
+        3,
+        4.6,
+        "8b5444"
+       ],
+       [
+        0,
+        3.3,
+        3.3,
+        0.4,
+        "f3f1ea"
+       ],
+       [
+        "open",
+        2.5,
+        3.4,
+        "f3f1ea"
+       ],
+       [
+        0,
+        2.9,
+        2.9,
+        0.4,
+        "f3f1ea"
+       ],
+       [
+        8,
+        2.5,
+        1.4,
+        1.5,
+        "6f9a86"
+       ],
+       [
+        8,
+        1.4,
+        0.06,
+        3.2,
+        "6f9a86"
+       ]
+      ]
+     }
+    ]
+   },
+   "by": {
+    "Alumni Hall": {
+     "wall": "9a6258",
+     "trim": "b9b3a8",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://en.wikipedia.org/wiki/Saint_Anselm_College"
+    },
+    "Sullivan Ice Arena": {
+     "wall": "c9c5bb",
+     "trim": "9a6258",
+     "f": 3,
+     "mt": 11,
+     "sure": "sure",
+     "src": "https://eckmanconstruction.com/portfolio-items/st-anselm-college-sullivan-ice-arena/"
+    },
+    "Geisel Library": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://criernewsroom.com/news/2024/09/26/construction-on-new-nursing-building-ahead-of-fall-opening-date"
+    },
+    "Cushing Student Center": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.nhbr.com/?p=28739"
+    },
+    "Perini Lecture Hall": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://criernewsroom.com/news/2024/09/26/construction-on-new-nursing-building-ahead-of-fall-opening-date"
+    },
+    "New Hampshire Institute of Politics & Political Library": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://criernewsroom.com/news/2024/09/26/construction-on-new-nursing-building-ahead-of-fall-opening-date"
+    },
+    "Stoutenburgh Gymnasium": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 3,
+     "mt": 9,
+     "sure": "likely",
+     "src": "https://www.anselm.edu/about/offices-centers-institutes/finance-administration/conference-event-services/our-campus"
+    },
+    "Danais/Primeau/Gerald/Cohen/Mareski Halls": {
+     "wall": "cfc6b4",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Hilary Hall": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://criernewsroom.com/news/2024/09/26/construction-on-new-nursing-building-ahead-of-fall-opening-date"
+    },
+    "Poisson Hall": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.nhbr.com/?p=183716"
+    },
+    "Brady Hall": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://criernewsroom.com/news/2024/09/26/construction-on-new-nursing-building-ahead-of-fall-opening-date"
+    },
+    "Bertrand Hall": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://criernewsroom.com/news/2024/09/26/construction-on-new-nursing-building-ahead-of-fall-opening-date"
+    },
+    "Comiskey Center (Fine Arts)": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://criernewsroom.com/news/2024/09/26/construction-on-new-nursing-building-ahead-of-fall-opening-date"
+    },
+    "Daley Maintenance Center": {
+     "wall": "b8b4a8",
+     "trim": "6d6a63",
+     "f": 5,
+     "mt": 7,
+     "sure": "guess"
+    },
+    "Raphael Hall": {
+     "wall": "9a6258",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "w397900645": {
+     "flat": 1
+    }
+   },
+   "fix": {
+    "w397900645": {
+     "flat": 1
+    }
+   }
+  },
+  "Plymouth State University": {
+   "style": "brick",
+   "tops": {
+    "Rounds Hall": [
+     {
+      "y": 17,
+      "clock": [
+       24.3,
+       1.3,
+       2.95
+      ],
+      "s": [
+       [
+        0,
+        2.9,
+        2.9,
+        9.4,
+        "8b5444"
+       ],
+       [
+        0,
+        3.2,
+        3.2,
+        0.4,
+        "f3f1ea"
+       ],
+       [
+        "open",
+        2.2,
+        2.8,
+        "f3f1ea"
+       ],
+       [
+        0,
+        2.6,
+        2.6,
+        0.3,
+        "f3f1ea"
+       ],
+       [
+        0,
+        2.6,
+        0.1,
+        2.8,
+        "55595c"
+       ]
+      ]
+     }
+    ],
+    "Herbert H. Lamson Library": [
+     {
+      "y": 12,
+      "s": [
+       [
+        0,
+        5.6,
+        0.1,
+        7.5,
+        "6b7478"
+       ]
+      ]
+     }
+    ]
+   },
+   "by": {
+    "ALLWell North": {
+     "wall": "b9bcbd",
+     "trim": "7c4a3c",
+     "f": 3,
+     "mt": 10,
+     "sure": "guess"
+    },
+    "Physical Education Center": {
+     "wall": "8a4b3c",
+     "trim": "b9b4a8",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "Ice Arena and Welcome Center": {
+     "wall": "8e4939",
+     "trim": "a5a39c",
+     "f": 3,
+     "mt": 9,
+     "sure": "likely",
+     "src": "https://www.athleticbusiness.com/project-galleries/architectural-showcase/V0A56CKfF5/plymouth-state-university-plymouth-nh"
+    },
+    "Silver Center for the Arts": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Hartman Union Building": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Herbert H. Lamson Library": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Boyd Science Center": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Harold E. Hyde Hall": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Mary Lyon Residence Hall": {
+     "wall": "8e4939",
+     "trim": "f0ece1",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://lbpa.com/?p=2064"
+    },
+    "Merrill Place Conference Center and Residence Hall": {
+     "wall": "8e4939",
+     "trim": "b3b3af",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Langdon Woods Residence Hall": {
+     "wall": "8e4939",
+     "trim": "a9adb0",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://iands.design/articles/42535/langdon-woods-residence-hall-plymouth-state-university-plymouth-nh"
+    },
+    "Prospect Dining Hall": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Draper and Maynard Building": {
+     "wall": "8b4838",
+     "trim": "d8d2c4",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://library.plymouth.edu/buildings"
+    },
+    "Non-Traditional Student Apts.": {
+     "wall": "b9ae98",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Guy E. Speare Administration Building": {
+     "wall": "8e4939",
+     "trim": "f0ece1",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.athleticbusiness.com/project-galleries/architectural-showcase/V0A56CKfF5/plymouth-state-university-plymouth-nh"
+    },
+    "Samuel Read Hall": {
+     "wall": "8e4939",
+     "trim": "f0ece1",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.athleticbusiness.com/project-galleries/architectural-showcase/V0A56CKfF5/plymouth-state-university-plymouth-nh"
+    },
+    "Pemigewasset Residence Hall": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Belknap Residence Hall": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Blair Residence Hall": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Grafton Residence Hall": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Geneva Smith Residence Hall": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Rounds Hall": {
+     "wall": "8c4433",
+     "trim": "d8cfbd",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.athleticbusiness.com/project-galleries/architectural-showcase/V0A56CKfF5/plymouth-state-university-plymouth-nh"
+    },
+    "Memorial Hall": {
+     "wall": "8e4939",
+     "trim": "f0ece1",
+     "f": 1,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://library.plymouth.edu/buildings"
+    },
+    "Highland Hall": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Center for Young Children and Families": {
+     "wall": "8e4939",
+     "trim": "cfcabd",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Faclities Services Building": {
+     "wall": "a9aaa6",
+     "trim": "7d7f7d",
+     "f": 3,
+     "mt": 11,
+     "sure": "guess"
+    },
+    "Co-Gen Plant": {
+     "wall": "8e4939",
+     "trim": "a5a39c",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "Centre Lodge": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "President's House": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Russell House": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Robert Frost House": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Holmes Alumni House": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    }
+   }
+  },
+  "Franklin Pierce University": {
+   "style": "brick",
+   "by": {
+    "Northfields Activity Center, \u201cThe Bubble\u201d": {
+     "wall": "f1f1ee",
+     "trim": "d9dad7",
+     "f": 3,
+     "mt": 10,
+     "sure": "sure",
+     "src": "https://libguides.franklinpierce.edu/campushistory/northfields-bubble"
+    },
+    "Dr. Arthur and Martha Pappas Health Sciences and Athletics Training Center /Fieldhouse / Performing Arts Center": {
+     "wall": "c9c8c0",
+     "trim": "7b2f35",
+     "f": 3,
+     "mt": 11,
+     "sure": "likely",
+     "src": "https://libguides.franklinpierce.edu/campushistory/field-house"
+    },
+    "Cheshire Hall": {
+     "wall": "cfc8b6",
+     "trim": "f4f2ec",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Petrocelli Hall": {
+     "wall": "cfc8b6",
+     "trim": "f4f2ec",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "North Woods Apartments": {
+     "wall": "cfc8b6",
+     "trim": "f4f2ec",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Lakeview Townhouses": {
+     "wall": "cfc8b6",
+     "trim": "f4f2ec",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Sawmill Apartments": {
+     "wall": "cfc8b6",
+     "trim": "f4f2ec",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Mountainview Apartments": {
+     "wall": "b8ad97",
+     "trim": "f4f2ec",
+     "f": 0,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://libguides.franklinpierce.edu/campushistory/mountain-view-apartments"
+    },
+    "Marcucella Hall": {
+     "wall": "8a5444",
+     "trim": "c5c0b4",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Fitzwater Center": {
+     "wall": "d3cbb9",
+     "trim": "7c6a58",
+     "f": 5,
+     "mt": 6,
+     "sure": "likely",
+     "src": "https://libguides.franklinpierce.edu/campushistory/dipietro-library"
+    },
+    "Edgewood Hall": {
+     "wall": "8a5444",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Monadnock Hall": {
+     "wall": "8a5444",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "DiGregorio Hall": {
+     "wall": "8a5444",
+     "trim": "d8d3c6",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Granite Hall": {
+     "wall": "a8a49a",
+     "trim": "8b8880",
+     "f": 5,
+     "mt": 6,
+     "sure": "likely",
+     "src": "https://libguides.franklinpierce.edu/campushistory/granite-hall"
+    },
+    "New Hampshire Hall": {
+     "wall": "a5a29b",
+     "trim": "7d7a73",
+     "f": 5,
+     "mt": 6,
+     "sure": "sure",
+     "src": "https://libguides.franklinpierce.edu/campushistory/new-hampshire-hall"
+    },
+    "Mt. Washington Hall": {
+     "wall": "a5a29b",
+     "trim": "7d7a73",
+     "f": 5,
+     "mt": 6,
+     "sure": "guess"
+    },
+    "The Bookstore": {
+     "wall": "cfc8b6",
+     "trim": "f4f2ec",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Peterson Manor": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://libguides.franklinpierce.edu/campushistory/peterson-manor"
+    },
+    "Boat House / Lakeside Educational Center": {
+     "wall": "8d7a62",
+     "trim": "e9e5da",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Campus Center, Cafeteria, Post Office": {
+     "wall": "a8967c",
+     "trim": "e9e5da",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Spagnuolo Hall": {
+     "wall": "a8967c",
+     "trim": "e9e5da",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Clifford Coles Hall": {
+     "wall": "8a3b32",
+     "trim": "f2f0ea",
+     "f": 0,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://libguides.franklinpierce.edu/campushistory/rindge-hall"
+    }
+   }
+  },
+  "Southern New Hampshire University": {
+   "style": "modern",
+   "by": {
+    "Athletic Complex": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "Freese Student Center": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Dining Center": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Exeter Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Operations Center": {
+     "wall": "b9b7b0",
+     "trim": "55585a",
+     "f": 5,
+     "mt": 7,
+     "sure": "guess"
+    },
+    "Monadnock Hall": {
+     "wall": "9b958b",
+     "trim": "4d4f50",
+     "f": 5,
+     "mt": 4,
+     "sure": "sure",
+     "src": "https://www.enr.com/articles/45972-award-of-merit-higher-educationresearch-monadnock-hall"
+    },
+    "Green Center": {
+     "wall": "9c5440",
+     "trim": "989188",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely",
+     "src": "https://www.archdaily.com/899876/green-center-for-student-success-at-southern-new-hampshire-university-analogue-studio"
+    },
+    "Tuckerman Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Edward S. Wolak Library Learning Commons": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Kingston Hall": {
+     "wall": "9b958b",
+     "trim": "4d4f50",
+     "f": 5,
+     "mt": 4,
+     "sure": "likely",
+     "src": "https://www.thebluebook.com/iProView/904289/stoneyard-inc/manufacturers/construction-projects/southern-new-hampshire-university-250903/"
+    },
+    "Webster Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Belknap Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Robert Frost Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Academic Center": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Hampton Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Stark Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "gone": 1
+    },
+    "Windsor Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Hospitality Center": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Gustafson Center": {
+     "wall": "9a958b",
+     "trim": "9c5440",
+     "f": 0,
+     "mt": 0,
+     "sure": "sure",
+     "src": "https://perrydean.com/snhu-gustafson-center"
+    },
+    "Washington Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "New Castle Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Conway Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Lincoln Hall": {
+     "wall": "9c5440",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    }
+   },
+   "fix": {
+    "Stark Hall": {
+     "gone": 1
+    }
+   }
+  },
+  "Rivier University": {
+   "style": "brick",
+   "by": {
+    "Muldoon Fitness Center": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "Sylvia Trottier Hall": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Education Center": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Dion Center": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Science and Innovation Center": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Memorial Hall": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Regina Library": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Guild Hall": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "New Residence Hall": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Trinity Hall": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Madeline Hall": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Windmill International": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess",
+     "skip": 1
+    },
+    "Adrienne Hall": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Presentation Hall": {
+     "wall": "9a5340",
+     "trim": "f2f0ea",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Molloy Hall": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    }
+   },
+   "fix": {
+    "Windmill International": {
+     "skip": 1
+    }
+   }
+  },
+  "Colby-Sawyer College": {
+   "style": "brick",
+   "tops": {
+    "Colgate Hall": [
+     {
+      "y": 15.5,
+      "s": [
+       [
+        0,
+        2.3,
+        2.3,
+        3.2,
+        "f3f1ea"
+       ],
+       [
+        0,
+        2.6,
+        2.6,
+        0.3,
+        "f3f1ea"
+       ],
+       [
+        8,
+        1.8,
+        1.8,
+        3.4,
+        "f3f1ea"
+       ],
+       [
+        8,
+        2.1,
+        2.1,
+        0.3,
+        "f3f1ea"
+       ],
+       [
+        8,
+        1.8,
+        0.9,
+        1.2,
+        "6f9a86"
+       ],
+       [
+        8,
+        0.9,
+        0.05,
+        3,
+        "6f9a86"
+       ]
+      ]
+     }
+    ]
+   },
+   "by": {
+    "Colgate Hall": {
+     "wall": "93503f",
+     "trim": "f6f4ee",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://catalog.colby-sawyer.edu/node/765"
+    },
+    "Sawyer Fine Arts Center": {
+     "wall": "93503f",
+     "trim": "d6d1c5",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Ware Student Center": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Curtis L. Ivey Science Center": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 5,
+     "mt": 1,
+     "sure": "likely"
+    },
+    "Davidow Center for Art + Design": {
+     "wall": "a3262a",
+     "trim": "6e7072",
+     "f": 3,
+     "mt": 10,
+     "sure": "sure",
+     "src": "https://vnews.com/2017/10/12/new-center-for-art-design-at-colby-sawyer-13013344/"
+    },
+    "Colby Homestead": {
+     "wall": "efece4",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://catalog.colby-sawyer.edu/node/765"
+    },
+    "Schaefer Center for Health Sciences": {
+     "wall": "e6e2d8",
+     "trim": "6e7072",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess"
+    },
+    "Danforth Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Lawson Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Rooke Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Burpee Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Best Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Abbey Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Austin Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Shepard Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Colby Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Page Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "McKean Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely"
+    },
+    "Mercer Hall": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess",
+     "src": "https://catalog.colby-sawyer.edu/node/765"
+    },
+    "Windy Hill School": {
+     "wall": "d9d3c4",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Lethbridge Lodge": {
+     "wall": "7b6248",
+     "trim": "a89878",
+     "f": 0,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://catalog.colby-sawyer.edu/node/765"
+    },
+    "William T. Baird Health and Counseling Center": {
+     "wall": "93503f",
+     "trim": "f4f1e8",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    }
+   }
+  },
+  "New Hampshire Technical Institute": {
+   "style": "modern",
+   "by": {
+    "NHTI Little Hall": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "McAuliffe-Shepard Discovery Center": {
+     "wall": "c9cbc9",
+     "trim": "4f6470",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess",
+     "src": "https://en.wikipedia.org/wiki/McAuliffe-Shepard_Discovery_Center"
+    },
+    "Elwood F. MacRury Hall": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "NHTI Library": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "NHTI North Hall": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "NHTI Sweeney Hall": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "NHTI Wellness Center": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 3,
+     "mt": 9,
+     "sure": "guess"
+    },
+    "NHTI Grappone Hall": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "NHTI Student Center": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "NHTI Farnum Hall": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "NHTI South Hall": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "CCSNH Office": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "NHTI Strout Hall": {
+     "wall": "96503d",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    }
+   }
+  },
+  "New England College": {
+   "style": "brick",
+   "by": {
+    "Lee Clement Arena": {
+     "wall": "c4c6c3",
+     "trim": "6c2a2f",
+     "f": 3,
+     "mt": 11,
+     "sure": "guess"
+    },
+    "Field House": {
+     "wall": "c4c6c3",
+     "trim": "6c2a2f",
+     "f": 3,
+     "mt": 11,
+     "sure": "guess"
+    },
+    "Science Building": {
+     "wall": "8b4f40",
+     "trim": "c5c0b4",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Simon Center": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Gilmore Dining Hall": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    },
+    "Colby Hall": {
+     "wall": "8b4f40",
+     "trim": "eeeae0",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Charter Hall": {
+     "wall": "8b4f40",
+     "trim": "eeeae0",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "West Hall": {
+     "wall": "8b4f40",
+     "trim": "eeeae0",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "East Hall": {
+     "wall": "8b4f40",
+     "trim": "eeeae0",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Connor Hall": {
+     "wall": "8b4f40",
+     "trim": "eeeae0",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "H Raymond Danforth Library": {
+     "wall": "8b4f40",
+     "trim": "eeeae0",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "Center for Educational Innovation": {
+     "wall": "8b4f40",
+     "trim": "eeeae0",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    },
+    "John Lyons Center": {
+     "wall": "d8d4c8",
+     "trim": "8b4f40",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess"
+    },
+    "Putnam Center": {
+     "wall": "d8d4c8",
+     "trim": "8b4f40",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess"
+    },
+    "Bridges Gym": {
+     "wall": "8b4f40",
+     "trim": "b5b2aa",
+     "f": 3,
+     "mt": 9,
+     "sure": "sure",
+     "src": "https://www.nec.edu/athletics-center-renovation"
+    },
+    "Spaulding House": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    }
+   }
+  },
+  "Nashua Community College": {
+   "style": "modern",
+   "by": {}
+  },
+  "Great Bay Community College": {
+   "style": "modern",
+   "by": {
+    "Great Bay Community College": {
+     "wall": "a3634a",
+     "trim": "d8d3c8",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    }
+   }
+  },
+  "Manchester Community College": {
+   "style": "modern",
+   "by": {
+    "Manchester Community College": {
+     "wall": "9a5845",
+     "trim": "c9c9c4",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    }
+   }
+  },
+  "Lakes Region Community College": {
+   "style": "modern",
+   "by": {}
+  },
+  "White Mountains Community College": {
+   "style": "modern",
+   "by": {}
+  },
+  "River Valley Community College - Lebanon Campus": {
+   "style": "modern",
+   "by": {
+    "River Valley Community College - Lebanon Campus": {
+     "wall": "96503d",
+     "trim": "e4dfd3",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    }
+   }
+  },
+  "University of New Hampshire School of Law": {
+   "style": "modern",
+   "by": {}
+  },
+  "University of New Hampshire at Manchester": {
+   "style": "modern",
+   "by": {
+    "University of New Hampshire at Manchester": {
+     "wall": "8a4535",
+     "trim": "d8d3c6",
+     "f": 1,
+     "mt": 0,
+     "sure": "likely",
+     "src": "https://www.harvardmagazine.com/2015/02/explorations-machester-redux"
+    }
+   },
+   "tops": {
+    "University of New Hampshire at Manchester": [
+     {
+      "y": 20,
+      "s": [
+       [
+        0,
+        3.2,
+        3.2,
+        9,
+        "8b5444"
+       ],
+       [
+        0,
+        3.5,
+        3.5,
+        0.4,
+        "b9b2a4"
+       ],
+       [
+        0,
+        3.4,
+        0.1,
+        5,
+        "55595c"
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  "New Hampshire Institute of Art": {
+   "style": "modern",
+   "by": {
+    "New Hampshire Institute of Art": {
+     "wall": "b9b6ae",
+     "trim": "c8c5bd",
+     "f": 4,
+     "mt": 4,
+     "plain": 1,
+     "sure": "sure",
+     "src": "https://npgallery.nps.gov/NRHP/GetAsset/NRHP/96000615_text"
+    },
+    "Fuller Hall": {
+     "wall": "a86f55",
+     "trim": "cfc8b8",
+     "f": 1,
+     "mt": 0,
+     "sure": "guess"
+    }
+   }
+  },
+  "Massachusetts College of Pharmacy and Health Sciences": {
+   "style": "modern",
+   "by": {
+    "Brant Building": {
+     "wall": "9a5340",
+     "trim": "d0ccc2",
+     "f": 5,
+     "mt": 1,
+     "sure": "guess"
+    }
+   }
+  },
+  "Judd Gregg Marine Research Complex": {
+   "style": "modern",
+   "by": {
+    "Pier Operations Facility": {
+     "wall": "b8bcb9",
+     "trim": "f2efe6",
+     "f": 5,
+     "mt": 2,
+     "sure": "guess",
+     "src": "https://marine.unh.edu/facility/judd-gregg-marine-research-complex"
+    }
+   }
+  },
+  "Thomas More College of Liberal Arts": {
+   "style": "brick",
+   "by": {
+    "Louis B. Warren Memorial Library": {
+     "wall": "f2f0ea",
+     "trim": "ffffff",
+     "f": 0,
+     "mt": 0,
+     "sure": "guess"
+    }
+   }
+  },
+  "River Valley Community College": {
+   "style": "modern"
+  },
+  "Antioch University": {
+   "style": "modern"
+  }
+ }
+}
